@@ -11,6 +11,8 @@ by hand.
 
 **Live demo:** https://mjanthony819.github.io/labelloop/
 
+**Demo video:** https://youtu.be/zICcw89wmV4
+
 ## The loop
 
 1. **Load** a CSV of comments (or the built-in synthetic demo set of 360
