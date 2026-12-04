@@ -18,13 +18,13 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-family: Geist,system-ui,-apple-system,sans-serif;
   font-size: 15px;
   line-height: 1.55;
 }
 
 h1, h2, h3 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Geist,system-ui,-apple-system,sans-serif;
   font-weight: 600;
   letter-spacing: 0.01em;
   color: var(--ink);
@@ -41,7 +41,7 @@ header.top {
 }
 
 header.top .brand {
-  font-family: Georgia, serif;
+  font-family: Geist,system-ui,-apple-system,sans-serif;
   font-size: 22px;
   color: var(--accent-ink);
 }
@@ -124,7 +124,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   border-radius: 6px;
   padding: 20px 22px;
   font-size: 17px;
-  font-family: Georgia, serif;
+  font-family: Geist,system-ui,-apple-system,sans-serif;
   margin-bottom: 14px;
   min-height: 72px;
 }
